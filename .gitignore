@@ -16,3 +16,7 @@
 local.properties
 .env
 debug.keystore
+
+# Chaves de assinatura
+*.jks
+*.keystore
