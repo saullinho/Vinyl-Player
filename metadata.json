@@ -1,0 +1,8 @@
+{
+  "name": "Vinyl Player",
+  "description": "Toca-discos virtual com vinil giratório, braço interativo, crackle em tempo real, modo foco imersivo, relógio LED 5x7 e capas em alta definição.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

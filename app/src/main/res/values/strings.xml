@@ -1,0 +1,186 @@
+<resources>
+    <string name="app_name">Vinyl Player</string>
+
+    <!-- Navegação e Top Bar -->
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_themes">Temas</string>
+    <string name="nav_back_to_turntable">Voltar ao toca-discos</string>
+    <string name="cd_open_library">Abrir biblioteca de músicas</string>
+    <string name="cd_open_themes">Escolher tema do toca-discos</string>
+    <string name="cd_open_settings">Abrir configurações e ajustes de áudio</string>
+    <string name="cd_navigate_back">Voltar</string>
+    <string name="cd_favorite_add">Favoritar faixa</string>
+    <string name="cd_favorite_remove">Remover dos favoritos</string>
+
+    <!-- Estados do Toca-discos -->
+    <string name="status_playing_rpm">33⅓ RPM • TOCANDO</string>
+    <string name="status_paused">EM PAUSA</string>
+    <string name="status_ready">PRONTO PARA TOCAR</string>
+    <string name="status_scrubbing">POSICIONANDO AGULHA</string>
+    <string name="no_track_title">Nenhuma faixa carregada</string>
+    <string name="no_track_subtitle">Escolha uma música local na biblioteca para colocar o disco para girar</string>
+    <string name="action_open_library">Abrir Biblioteca</string>
+    <string name="action_grant_permission">Permitir acesso às músicas</string>
+
+    <!-- Metadados fallback -->
+    <string name="unknown_title">Faixa desconhecida</string>
+    <string name="unknown_artist">Artista desconhecido</string>
+    <string name="unknown_album">Álbum desconhecido</string>
+
+    <!-- Controles de Reprodução -->
+    <string name="cd_play">Tocar</string>
+    <string name="cd_pause">Pausar</string>
+    <string name="cd_next">Próxima faixa</string>
+    <string name="cd_previous">Faixa anterior</string>
+    <string name="cd_shuffle">Modo aleatório</string>
+    <string name="cd_repeat">Modo repetir</string>
+    <string name="repeat_off">Repetir desativado</string>
+    <string name="repeat_all">Repetir tudo</string>
+    <string name="repeat_one">Repetir faixa</string>
+    <string name="label_volume">Volume</string>
+    <string name="cd_volume_icon">Volume da música</string>
+
+    <!-- Crackle de Vinil -->
+    <string name="crackle_title">Crackle de vinil</string>
+    <string name="crackle_on">Ligado</string>
+    <string name="crackle_off">Desligado</string>
+    <string name="crackle_intensity">Intensidade</string>
+    <string name="cd_crackle_toggle">Ativar ou desativar efeito de crackle do vinil</string>
+
+    <!-- Temas -->
+    <string name="themes_sheet_title">Tema do Toca-discos</string>
+    <string name="themes_sheet_subtitle">Salvo automaticamente nas suas preferências</string>
+    <string name="theme_modern_black">Preto moderno</string>
+    <string name="theme_modern_black_desc">Cinza-chumbo fosco e detalhes prata</string>
+    <string name="theme_classic_wood">Madeira clássico</string>
+    <string name="theme_classic_wood_desc">Marrom-escuro plano com acentos amadeirados</string>
+    <string name="theme_retro_70s">Retrô anos 70</string>
+    <string name="theme_retro_70s_desc">Laranja-queimado liso e acentos creme</string>
+    <string name="theme_minimal_white">Branco minimalista</string>
+    <string name="theme_minimal_white_desc">Cinza muito claro, disco preto e textos escuros</string>
+    <string name="theme_eink_panel">Painel E-ink</string>
+    <string name="theme_eink_panel_desc">Papel eletrônico claro, tinta fosca e capa Color E-ink</string>
+    <string name="theme_eink_dark">Painel E-ink Escuro</string>
+    <string name="theme_eink_dark_desc">E-ink modo noturno em grafite fosco, tinta clara e capa Color E-ink</string>
+
+    <!-- Biblioteca -->
+    <string name="library_title">Biblioteca</string>
+    <string name="library_search_hint">Buscar música, artista ou álbum…</string>
+    <string name="cd_clear_search">Limpar busca</string>
+    <string name="library_all_folders">Todas as pastas</string>
+    <string name="library_refresh">Atualizar biblioteca</string>
+    <string name="library_tracks_count">%1$d faixas</string>
+    <string name="library_single_track">1 faixa</string>
+    <string name="library_permission_title">Acesso às músicas do aparelho</string>
+    <string name="library_permission_body">Para listar suas músicas locais, capas e pastas, o Vinyl Player precisa da permissão de leitura de áudio.</string>
+    <string name="library_permission_denied_note">Caso tenha negado antes, libere a permissão de Música e Áudio nas configurações do Android.</string>
+    <string name="action_open_settings">Abrir Configurações</string>
+    <string name="library_empty_title">Nenhuma música encontrada</string>
+    <string name="library_empty_filtered">Nenhuma faixa corresponde ao filtro atual. Tente limpar a busca ou selecionar outra pasta.</string>
+    <string name="library_empty_device">Adicione arquivos de áudio (MP3, FLAC, WAV, M4A) ao aparelho e toque em atualizar.</string>
+
+    <!-- Descrições de acessibilidade -->
+    <string name="cd_vinyl_disc">Disco de vinil giratório, arraste para avançar ou retroceder a faixa</string>
+    <string name="cd_tonearm">Braço e agulha do toca-discos, arraste sobre o disco para posicionar</string>
+    <string name="cd_album_cover">Capa do álbum</string>
+
+    <!-- Notificação -->
+    <string name="notification_channel_name">Reprodução do Vinyl Player</string>
+    <string name="notification_channel_desc">Controles de música e efeito de vinil em segundo plano</string>
+
+    <!-- Seletor de Modo e Acompanhamento de Player Externo -->
+    <string name="mode_local_player">Player próprio</string>
+    <string name="mode_external_companion">Acompanhar outro player</string>
+    <string name="notification_listener_label">Vinyl Player (Leitor de Mídia)</string>
+    <string name="companion_connected_to">Conectado a %1$s</string>
+    <string name="companion_waiting_title">Aguardando outro player</string>
+    <string name="companion_waiting_subtitle">Dê play no Spotify, YouTube Music ou outro app de música para o vinil girar e o crackle tocar junto.</string>
+    <string name="companion_permission_title">Acesso às notificações de mídia</string>
+    <string name="companion_permission_body">Para ler capa, título, artista e controlar Spotify, YouTube Music ou outros players em tempo real, o Vinyl Player precisa da permissão de acesso às notificações do Android.\n\nNenhuma mensagem ou notificação pessoal é armazenada.</string>
+    <string name="companion_permission_cta">Ativar acesso às notificações</string>
+    <string name="companion_permission_hint">Na tela seguinte, selecione \"Vinyl Player\" e volte ao aplicativo.</string>
+    <string name="companion_channel_name">Crackle em modo acompanhamento</string>
+    <string name="companion_channel_desc">Mantém o crackle de vinil sincronizado com outro player mesmo com a tela apagada</string>
+    <string name="companion_notif_title">Vinyl Player • Modo Acompanhamento</string>
+    <string name="companion_notif_waiting">Sincronizado com outros players</string>
+    <string name="companion_notif_playing">%1$s — %2$s</string>
+
+    <!-- Configurações e Estilo do Rótulo -->
+    <string name="settings_sheet_title">Configurações</string>
+    <string name="settings_disc_style_section">Estilo do disco</string>
+    <string name="disc_style_classic_black">Clássico preto</string>
+    <string name="disc_style_classic_black_desc">Vinil preto profundo tradicional</string>
+    <string name="disc_style_black_light_label">Preto com rótulo claro</string>
+    <string name="disc_style_black_light_label_desc">Papel claro com título, artista e código de barras</string>
+    <string name="disc_style_translucent_red">Vermelho translúcido</string>
+    <string name="disc_style_translucent_red_desc">Vinil colorido rubi translúcido</string>
+    <string name="disc_style_translucent_blue">Azul translúcido</string>
+    <string name="disc_style_translucent_blue_desc">Vinil colorido safira translúcido</string>
+    <string name="disc_style_picture_disc">Picture disc</string>
+    <string name="disc_style_picture_disc_desc">Capa do álbum cobrindo o disco inteiro</string>
+    <string name="disc_style_ivory_white">Branco marfim</string>
+    <string name="disc_style_ivory_white_desc">Disco claro com sulcos escuros de alto contraste</string>
+    <string name="disc_style_gold_metallic">Dourado metálico</string>
+    <string name="disc_style_gold_metallic_desc">Edição especial dourada metálica</string>
+
+    <string name="settings_label_style_section">Rótulo central</string>
+    <string name="label_style_album_art">Capa do álbum</string>
+    <string name="label_style_album_art_desc">Capa recortada preenchendo o centro</string>
+    <string name="label_style_classic_paper">Rótulo claro clássico</string>
+    <string name="label_style_classic_paper_desc">Título, artista, furo central e código de barras</string>
+    <string name="label_custom_gallery_pick">Escolher imagem da galeria</string>
+    <string name="label_custom_gallery_change">Trocar imagem personalizada</string>
+    <string name="label_custom_gallery_reset">Voltar ao automático</string>
+    <string name="label_custom_gallery_active">Imagem personalizada ativa no centro do disco</string>
+    <string name="label_custom_gallery_hint">Substitui a capa do álbum no rótulo central</string>
+    <string name="settings_audio_section">Áudio e vinil</string>
+    <string name="settings_playback_section">Reprodução</string>
+    <string name="settings_notification_access">Acesso às notificações</string>
+    <string name="settings_notification_granted">Ativo</string>
+    <string name="settings_notification_needed">Configurar</string>
+
+    <!-- Visibilidade Disco / Relógio -->
+    <string name="cd_cycle_stage_visibility">Alternar exibição entre disco, relógio ou ambos</string>
+    <string name="action_visibility_short">Camadas</string>
+    <string name="visibility_mode_both">Disco + relógio</string>
+    <string name="visibility_mode_clock_only">Só relógio</string>
+    <string name="visibility_mode_disc_only">Só disco</string>
+
+    <!-- Modo Foco e Relógio LED -->
+    <string name="cd_enter_fullscreen">Ativar modo foco</string>
+    <string name="cd_exit_fullscreen">Sair do modo foco</string>
+    <string name="action_exit_focus">Sair</string>
+    <string name="action_clock_toggle_short">Relógio</string>
+    <string name="cd_toggle_clock">Ligar ou desligar relógio</string>
+    <string name="settings_transition_section">Transição de disco</string>
+    <string name="transition_style_page_turn">Virar página</string>
+    <string name="transition_style_page_turn_desc">Rotação 3D suave como folha de livro</string>
+    <string name="transition_style_slide">Deslizar</string>
+    <string name="transition_style_slide_desc">Deslizamento horizontal com fade</string>
+    <string name="settings_clock_section">Relógio LED</string>
+    <string name="clock_enable_title">Exibir relógio na tela</string>
+    <string name="clock_enable_subtitle">Painel matriz de pontos 5x7 nos cantos</string>
+    <string name="clock_seconds">Mostrar segundos</string>
+    <string name="clock_date">Mostrar data</string>
+    <string name="clock_blink_colon">Piscar dois-pontos (:)</string>
+    <string name="clock_format_label">Formato da hora</string>
+    <string name="clock_format_24h">24h</string>
+    <string name="clock_format_12h">12h</string>
+    <string name="clock_corner_label">Posição na tela</string>
+    <string name="clock_corner_top_left">Sup. esquerdo</string>
+    <string name="clock_corner_top_right">Sup. direito</string>
+    <string name="clock_corner_bottom_left">Inf. esquerdo</string>
+    <string name="clock_corner_bottom_right">Inf. direito</string>
+    <string name="clock_size_label">Tamanho</string>
+    <string name="clock_size_small">Pequeno</string>
+    <string name="clock_size_medium">Médio</string>
+    <string name="clock_size_large">Grande</string>
+    <string name="clock_scale_label">Tamanho do relógio</string>
+    <string name="clock_center_action">Centralizar</string>
+    <string name="clock_reset_action">Resetar posição e tamanho</string>
+    <string name="clock_free_gesture_hint">Arraste o relógio com 1 dedo pela tela ou faça pinça com 2 dedos para redimensionar.</string>
+    <string name="cd_more_options">Mais opções</string>
+    <string name="clock_color_label">Cor dos LEDs</string>
+    <string name="clock_color_hex_hint">Cor HEX (ex: #F4E842)</string>
+    <string name="clock_color_hue_label">Cor livre</string>
+</resources>
